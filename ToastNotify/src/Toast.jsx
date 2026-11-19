@@ -7,12 +7,12 @@ const Toast = () => {
     setShow(true);
     setTimeout(() => {
       setShow(false);
-    }, 3000); // 3 second baad automatic gayab
+    }, 3000); 
   };
 
   return (
     <div className="flex flex-col justify-between m-5 p-3">
-      {/* Buttons */}
+   
       <div className="flex flex-row gap-3 justify-center items-center h-100">
         <div><button onClick={triggerToast} className="bg-green-500 text-white p-2 rounded">Success</button></div>
         <div><button onClick={triggerToast} className="bg-blue-500 text-white p-2 rounded">Info</button></div>
