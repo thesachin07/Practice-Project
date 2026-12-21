@@ -2,7 +2,7 @@ import { useState } from "react";
 import Counter from "./components/counter.jsx";
 import Textbox from "./components/textbox.jsx";
 import Stopwatch from "./components/stopwatch.jsx";
-import ToggleButton from "./components/toggleButton.jsx";
+import ToggleButton from "./toggleButton.jsx";
 import Card from "./components/Card.jsx";
 import Child1 from "./components/child1.jsx";
 import Child2 from "./components/child2.jsx";
