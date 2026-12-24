@@ -8,6 +8,7 @@ import Child1 from "./components/child1.jsx";
 import Child2 from "./components/child2.jsx";
 import ToggleSwitch from "./components/ToggleSwitch.jsx";
 
+
 function App() {
   const [count, setCount] = useState(0);
   const [text, setText] = useState("")
@@ -52,6 +53,8 @@ function App() {
       <ToggleSwitch isOn={isOn} setIsOn={setIsOn} />
       <p>State in App.jsx: {isOn ? "ON" : "OFF"}</p>
     </div>
+
+    
     </>
 )}
 
